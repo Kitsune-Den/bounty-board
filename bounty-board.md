@@ -1,6 +1,6 @@
 # 7 Days to Die — Community Mod Bounty Board
 
-**Curated by Kitsune Den** | Last updated: 2026-05-10  
+**Curated by Kitsune Den** | Last updated: 2026-06-07  
 Source: [The Fun Pimps Official Forums](https://community.thefunpimps.com/forums/discussion-and-requests.40/) — real requests from real players.
 
 ---
@@ -134,6 +134,33 @@ Server admins want granular control over weather duration in biomes.xml but the 
 
 ---
 
+### BB-021 — Custom AssetBundle Particles for Turrets
+**Status:** 🔴 Open | **Difficulty:** Hard | **Server-Side:** No/Unknown
+
+Server admins can't use custom particle effects from AssetBundles for autoTurret ParticlesMuzzleFire property. This blocks visual customization of modded turrets and defensive systems without requiring client-side downloads.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/is-it-possible-to-use-custom-assetbundle-particles-for-particlesmuzzlefire-on-autoturret-class.47407/)
+
+---
+
+### BB-022 — Mass Delete Missing/Obsolete Blocks
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** No/Unknown
+
+No efficient way to bulk-remove blue placeholder blocks from removed mods. Server admins need this to clean up worlds after mod updates or removals without manual block-by-block deletion.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/need-help-how-to-mass-delete-missing-texture-blocks-blue-squares-with-question-marks.47332/)
+
+---
+
+### BB-023 — Server-Only Content Limits Documentation
+**Status:** 🔴 Open | **Difficulty:** Low | **Server-Side:** No/Unknown
+
+Server admins need clear boundaries on what XML/Harmony mods work without client downloads (models, icons, sounds, prefabs). This would prevent wasted development time on features requiring client-side files.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/whats-possible-that-does-not-require-extra-steps.47194/)
+
+---
+
 ## 🎮 Quality of Life
 
 ### BB-009 — Shared Map Exploration
@@ -196,6 +223,15 @@ Enable multichannel audio output for better spatial awareness (especially zombie
 Players want to place blocks at arbitrary angles (not just 90°) to recreate historical European cities with irregular street layouts. This would require engine-level changes to the placement system.
 
 **Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/free-rotation-of-buildings-blocks.47170/)
+
+---
+
+### BB-020 — Dart Traps Block Damage
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** Yes
+
+Vanilla dart traps can't damage blocks despite seeming straightforward to implement via ammo properties. Server admins need this for base defense mechanics and creative trap designs.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/challenge-can-anyone-make-dart-traps-damage-blocks.47428/)
 
 ---
 

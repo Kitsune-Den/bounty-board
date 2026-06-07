@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-05-10",
+    "lastUpdated": "2026-06-07",
     "source": "https://community.thefunpimps.com/forums/discussion-and-requests.40/"
   },
   "bounties": [
@@ -434,6 +434,94 @@
       "link": {
         "label": "Forum Thread ↗",
         "url": "https://community.thefunpimps.com/threads/free-rotation-of-buildings-blocks.47170/"
+      }
+    },
+    {
+      "id": "BB-020",
+      "title": "Dart Traps Block Damage",
+      "description": "Vanilla dart traps can't damage blocks despite seeming straightforward to implement via ammo properties. Server admins need this for base defense mechanics and creative trap designs.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "qol"
+      ],
+      "tags": [
+        {
+          "label": "Server-Side",
+          "variant": "server"
+        },
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/challenge-can-anyone-make-dart-traps-damage-blocks.47428/"
+      }
+    },
+    {
+      "id": "BB-021",
+      "title": "Custom AssetBundle Particles for Turrets",
+      "description": "Server admins can't use custom particle effects from AssetBundles for autoTurret ParticlesMuzzleFire property. This blocks visual customization of modded turrets and defensive systems without requiring client-side downloads.",
+      "status": "open",
+      "difficulty": 3,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/is-it-possible-to-use-custom-assetbundle-particles-for-particlesmuzzlefire-on-autoturret-class.47407/"
+      }
+    },
+    {
+      "id": "BB-022",
+      "title": "Mass Delete Missing/Obsolete Blocks",
+      "description": "No efficient way to bulk-remove blue placeholder blocks from removed mods. Server admins need this to clean up worlds after mod updates or removals without manual block-by-block deletion.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        },
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/need-help-how-to-mass-delete-missing-texture-blocks-blue-squares-with-question-marks.47332/"
+      }
+    },
+    {
+      "id": "BB-023",
+      "title": "Server-Only Content Limits Documentation",
+      "description": "Server admins need clear boundaries on what XML/Harmony mods work without client downloads (models, icons, sounds, prefabs). This would prevent wasted development time on features requiring client-side files.",
+      "status": "open",
+      "difficulty": 1,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/whats-possible-that-does-not-require-extra-steps.47194/"
       }
     }
   ]
