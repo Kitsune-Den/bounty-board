@@ -1,6 +1,6 @@
 # 7 Days to Die — Community Mod Bounty Board
 
-**Curated by Kitsune Den** | Last updated: 2026-05-10  
+**Curated by Kitsune Den** | Last updated: 2026-06-14  
 Source: [The Fun Pimps Official Forums](https://community.thefunpimps.com/forums/discussion-and-requests.40/) — real requests from real players.
 
 ---
@@ -134,6 +134,42 @@ Server admins want granular control over weather duration in biomes.xml but the 
 
 ---
 
+### BB-020 — Make Dart Traps Damage Blocks
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** No/Unknown
+
+Dart traps currently can't damage blocks even when block damage is added to their ammo. Server admins want this for creative trap designs and base defense scenarios.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/challenge-can-anyone-make-dart-traps-damage-blocks.47428/)
+
+---
+
+### BB-021 — Custom AssetBundle Particles for Turrets
+**Status:** 🔴 Open | **Difficulty:** Hard | **Server-Side:** No/Unknown
+
+Server admins want to use custom muzzle flash particles from AssetBundles on auto-turrets, but the ParticlesMuzzleFire property appears hardcoded to vanilla effects only.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/is-it-possible-to-use-custom-assetbundle-particles-for-particlesmuzzlefire-on-autoturret-class.47407/)
+
+---
+
+### BB-023 — Bulk Delete Missing Texture Blocks
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** No/Unknown
+
+Server admins need a way to mass-delete obsolete placeholder blocks (blue squares with question marks) left over from removed mods. Current Find & Replace tools can't target them.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/need-help-how-to-mass-delete-missing-texture-blocks-blue-squares-with-question-marks.47332/)
+
+---
+
+### BB-024 — Server-Side Only Content Support
+**Status:** 🔴 Open | **Difficulty:** Hard | **Server-Side:** Yes
+
+Modders need clarity on what's possible with server-side only modifications (no client downloads). Custom icons, models, sounds all require client mods. Need better workshop or content-streaming support.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/whats-possible-that-does-not-require-extra-steps.47194/)
+
+---
+
 ## 🎮 Quality of Life
 
 ### BB-009 — Shared Map Exploration
@@ -196,6 +232,15 @@ Enable multichannel audio output for better spatial awareness (especially zombie
 Players want to place blocks at arbitrary angles (not just 90°) to recreate historical European cities with irregular street layouts. This would require engine-level changes to the placement system.
 
 **Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/free-rotation-of-buildings-blocks.47170/)
+
+---
+
+### BB-022 — Fix Large Entity Model Clipping
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** No/Unknown
+
+Custom entity models (dinosaurs, robots) clip badly through players and doors. Need a way to create invisible collision shells around models to prevent visual glitches during combat.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/any-way-to-keep-larger-models-from-clipping-badly.47405/)
 
 ---
 

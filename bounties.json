@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-05-10",
+    "lastUpdated": "2026-06-14",
     "source": "https://community.thefunpimps.com/forums/discussion-and-requests.40/"
   },
   "bounties": [
@@ -434,6 +434,118 @@
       "link": {
         "label": "Forum Thread ↗",
         "url": "https://community.thefunpimps.com/threads/free-rotation-of-buildings-blocks.47170/"
+      }
+    },
+    {
+      "id": "BB-020",
+      "title": "Make Dart Traps Damage Blocks",
+      "description": "Dart traps currently can't damage blocks even when block damage is added to their ammo. Server admins want this for creative trap designs and base defense scenarios.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/challenge-can-anyone-make-dart-traps-damage-blocks.47428/"
+      }
+    },
+    {
+      "id": "BB-021",
+      "title": "Custom AssetBundle Particles for Turrets",
+      "description": "Server admins want to use custom muzzle flash particles from AssetBundles on auto-turrets, but the ParticlesMuzzleFire property appears hardcoded to vanilla effects only.",
+      "status": "open",
+      "difficulty": 3,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/is-it-possible-to-use-custom-assetbundle-particles-for-particlesmuzzlefire-on-autoturret-class.47407/"
+      }
+    },
+    {
+      "id": "BB-022",
+      "title": "Fix Large Entity Model Clipping",
+      "description": "Custom entity models (dinosaurs, robots) clip badly through players and doors. Need a way to create invisible collision shells around models to prevent visual glitches during combat.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "qol"
+      ],
+      "tags": [
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/any-way-to-keep-larger-models-from-clipping-badly.47405/"
+      }
+    },
+    {
+      "id": "BB-023",
+      "title": "Bulk Delete Missing Texture Blocks",
+      "description": "Server admins need a way to mass-delete obsolete placeholder blocks (blue squares with question marks) left over from removed mods. Current Find & Replace tools can't target them.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        },
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/need-help-how-to-mass-delete-missing-texture-blocks-blue-squares-with-question-marks.47332/"
+      }
+    },
+    {
+      "id": "BB-024",
+      "title": "Server-Side Only Content Support",
+      "description": "Modders need clarity on what's possible with server-side only modifications (no client downloads). Custom icons, models, sounds all require client mods. Need better workshop or content-streaming support.",
+      "status": "open",
+      "difficulty": 3,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server-Side",
+          "variant": "server"
+        },
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        },
+        {
+          "label": "High Demand",
+          "variant": "high"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/whats-possible-that-does-not-require-extra-steps.47194/"
       }
     }
   ]
