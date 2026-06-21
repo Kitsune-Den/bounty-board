@@ -1,6 +1,6 @@
 # 7 Days to Die — Community Mod Bounty Board
 
-**Curated by Kitsune Den** | Last updated: 2026-05-10  
+**Curated by Kitsune Den** | Last updated: 2026-06-21  
 Source: [The Fun Pimps Official Forums](https://community.thefunpimps.com/forums/discussion-and-requests.40/) — real requests from real players.
 
 ---
@@ -72,6 +72,15 @@ Replace automatic airdrops with craftable flares that players throw to call drop
 
 ---
 
+### BB-022 — Craft/Build from Nearby Storage
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** No/Unknown
+
+Pull crafting resources directly from storage containers within land claim range instead of requiring manual inventory transfers. Smooths building/crafting workflow and reduces inventory micromanagement.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/suggestion-add-craft-build-from-storage.47558/)
+
+---
+
 ## ⚔️ Server Admin
 
 ### BB-006 — Server-Side Mod Discovery
@@ -131,6 +140,15 @@ Server admins want to disable trader area protection to clean up trash/broken bl
 Server admins want granular control over weather duration in biomes.xml but the current duration attribute behavior is unclear. Better documentation or a UI tool for weather tuning would help customize server atmosphere.
 
 **Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/increase-duration-of-rainy-weather.47298/)
+
+---
+
+### BB-021 — Sandbox Override for Non-Default Values
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** Yes
+
+Enable modders to use sandbox_overrides.xml to set required settings to non-default values. Currently only default values can be enforced, limiting mod configuration options for server admins.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/request-sandbox_override-with-non-default-value.47690/)
 
 ---
 
@@ -196,6 +214,24 @@ Enable multichannel audio output for better spatial awareness (especially zombie
 Players want to place blocks at arbitrary angles (not just 90°) to recreate historical European cities with irregular street layouts. This would require engine-level changes to the placement system.
 
 **Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/free-rotation-of-buildings-blocks.47170/)
+
+---
+
+### BB-020 — Crafting Bundles Without Base Recipe Requirement
+**Status:** 🔴 Open | **Difficulty:** Medium | **Server-Side:** No/Unknown
+
+Allow modders to define multi-item outputs in forge/workshop recipes without needing a base recipe to build from. This would enable creating bundles (e.g., 10 plant fiber + 30 gunpowder + 8 pipes = 3 pipe bombs) without exposing intermediate crafting steps.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/crafting-suggestion.47576/)
+
+---
+
+### BB-023 — Individual Operating Hours Per Trader
+**Status:** 🔴 Open | **Difficulty:** Low | **Server-Side:** No/Unknown
+
+Allow each trader to have unique opening hours instead of all traders sharing the same schedule. Adds variety and realism to trader interactions.
+
+**Link:** [Forum Thread ↗](https://community.thefunpimps.com/threads/individual-hours-for-traders.47616/)
 
 ---
 
