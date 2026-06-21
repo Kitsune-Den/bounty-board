@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-05-10",
+    "lastUpdated": "2026-06-21",
     "source": "https://community.thefunpimps.com/forums/discussion-and-requests.40/"
   },
   "bounties": [
@@ -434,6 +434,94 @@
       "link": {
         "label": "Forum Thread ↗",
         "url": "https://community.thefunpimps.com/threads/free-rotation-of-buildings-blocks.47170/"
+      }
+    },
+    {
+      "id": "BB-020",
+      "title": "Crafting Bundles Without Base Recipe Requirement",
+      "description": "Allow modders to define multi-item outputs in forge/workshop recipes without needing a base recipe to build from. This would enable creating bundles (e.g., 10 plant fiber + 30 gunpowder + 8 pipes = 3 pipe bombs) without exposing intermediate crafting steps.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "qol"
+      ],
+      "tags": [
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/crafting-suggestion.47576/"
+      }
+    },
+    {
+      "id": "BB-021",
+      "title": "Sandbox Override for Non-Default Values",
+      "description": "Enable modders to use sandbox_overrides.xml to set required settings to non-default values. Currently only default values can be enforced, limiting mod configuration options for server admins.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "admin"
+      ],
+      "tags": [
+        {
+          "label": "Server Admin",
+          "variant": "admin"
+        },
+        {
+          "label": "Server-Side",
+          "variant": "server"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/request-sandbox_override-with-non-default-value.47690/"
+      }
+    },
+    {
+      "id": "BB-022",
+      "title": "Craft/Build from Nearby Storage",
+      "description": "Pull crafting resources directly from storage containers within land claim range instead of requiring manual inventory transfers. Smooths building/crafting workflow and reduces inventory micromanagement.",
+      "status": "open",
+      "difficulty": 2,
+      "categories": [
+        "high"
+      ],
+      "tags": [
+        {
+          "label": "High Demand",
+          "variant": "high"
+        },
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/suggestion-add-craft-build-from-storage.47558/"
+      }
+    },
+    {
+      "id": "BB-023",
+      "title": "Individual Operating Hours Per Trader",
+      "description": "Allow each trader to have unique opening hours instead of all traders sharing the same schedule. Adds variety and realism to trader interactions.",
+      "status": "open",
+      "difficulty": 1,
+      "categories": [
+        "qol"
+      ],
+      "tags": [
+        {
+          "label": "Quality of Life",
+          "variant": "qol"
+        }
+      ],
+      "link": {
+        "label": "Forum Thread ↗",
+        "url": "https://community.thefunpimps.com/threads/individual-hours-for-traders.47616/"
       }
     }
   ]
